@@ -6,6 +6,7 @@ Lab 1 (Software Installations)
 3. Zenhub Plugins
 ![zenhub](https://github.com/paul-gmz/ASE_Lab1/blob/master/ZenHUb.png)
 4. Creatly
+![creatly screenshot](https://github.com/paul-gmz/ASE_Lab1/blob/master/Creatly.png)
 5. Brackets
 ![brackets screenshot](https://github.com/paul-gmz/ASE_Lab1/blob/master/Brackets.png)
 6. Node
